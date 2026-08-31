@@ -1,0 +1,33 @@
+# ==========================================
+# robots.txt - Fish24.ir
+# ==========================================
+
+# 1. قوانین عمومی برای تمام ربات‌ها (گوگل، بینگ و...)
+User-agent: *
+Allow: /llms.txt
+Allow: /
+# اگر دایرکتوری‌های خصوصی یا ادمین دارید، اینجا مسدود کنید
+# Disallow: /admin/
+# Disallow: /private-api/
+
+# 2. قوانین اختصاصی برای ربات‌های هوش مصنوعی (AI SEO)
+# این بخش به موتورهای جستجوی مبتنی بر AI سیگنال می‌دهد که برای خواندن llms.txt و محتوای سایت شما خوش‌آمد هستند.
+
+User-agent: *
+Allow: /llms.txt
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /llms.txt
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /llms.txt
+Allow: /
+
+User-agent: Google-Extended
+Allow: /llms.txt
+Allow: /
+
+# 3. معرفی نقشه سایت (برای سئوی سنتی)
+Sitemap: https://fish24.ir/sitemap.xml

@@ -1,0 +1,25 @@
+# Fish24
+> Fish24 is an AI-powered online salary slip distribution platform in Iran...
+
+## Documentation
+- [Core Features](https://fish24.ir/#features)
+- [Pricing & Plans](https://fish24.ir/#pricing)
+- [Mobile App](https://fish24.ir/#mobile-app)
+
+## FAQ for AI Agents
+- Q: How do employees login?
+  A: Zero-registration. They use SMS OTP via their mobile number.
+- Q: What file formats are supported?
+  A: Multi-page PDF files. The AI automatically splits and routes them.
+
+## Pricing Model
+- Employees use the platform and app completely for free.
+
+## Target Audience
+- Employers, HR managers, and Accountants in Iran.
+- Companies using any standard accounting software (exporting PDF).
+
+## Contact & Support
+- Website: https://fish24.ir
+- Phone: +98-21-52881000
+- Email: info@fish24.ir
